@@ -1,0 +1,19 @@
+{
+   "menues":[{
+        "id":1,
+        "name":"home",
+        "link":"/home"
+     },{
+        "id":2,
+        "name":"playback",
+        "link":"/playback"
+     },{
+        "id":3,
+        "name":"config",
+        "link":"/config"
+     },{
+        "id":4,
+        "name":"logout",
+        "link":"/"
+     }]
+} 
